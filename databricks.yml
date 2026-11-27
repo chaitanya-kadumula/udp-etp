@@ -1,0 +1,5 @@
+bundle:
+  name: udp_etp
+
+include:
+  - resources/*.yml

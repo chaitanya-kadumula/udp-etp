@@ -1,0 +1,8 @@
+resources:
+  jobs:
+    sample_etl_job:
+      name: "sample_etl_job"
+      tasks:
+        - task_key: "sample_notebook_task"
+          notebook_task:
+            notebook_path: "../src/sample_notebook.py"
