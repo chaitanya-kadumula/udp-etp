@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # Sample ETP Notebook
 # MAGIC This notebook demonstrates a basic Bronze-to-Silver ETL pattern.
@@ -43,3 +47,10 @@ from pyspark.sql import functions as F
 #     .mode("append")
 #     .saveAsTable("catalog.schema.silver_table")
 # )
+
+# COMMAND ----------
+
+print("hello")
+
+# COMMAND ----------
+
